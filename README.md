@@ -1,4 +1,6 @@
 # Ollama Python Library
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FFlo-fro%2Follama-python.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2FFlo-fro%2Follama-python?ref=badge_shield)
+
 
 The Ollama Python library provides the easiest way to integrate Python 3.10+ projects with [Ollama](https://github.com/ollama/ollama).
 
@@ -319,3 +321,7 @@ except ollama.ResponseError as e:
   if e.status_code == 404:
     ollama.pull(model)
 ```
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FFlo-fro%2Follama-python.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2FFlo-fro%2Follama-python?ref=badge_large)
